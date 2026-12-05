@@ -47,7 +47,7 @@ C'est un titre protégé en France : seuls des professionnels formés et enregis
 
 Je ne suis ni médecin, ni psychologue, ni psychothérapeute. J'accompagne par le corps : présence, toucher, respiration, mouvement. Ce travail peut beaucoup apporter, mais **il ne remplace pas un suivi médical ou psychologique**. Il vient en complément.
 
-Si tu traverses une dépression, une anxiété qui t'empêche de vivre ou un trouble des conduites alimentaires, commence par voir ton médecin ou un psychologue. Et si tu viens me voir, on en parle ensemble : je peux t'aider à trouver le bon interlocuteur. Pour savoir comment repérer un praticien fiable (et ceux à fuir), lis [thérapies alternatives : ce qui marche vraiment](/therapies-alternatives-ce-qui-marche-vraiment).
+Si tu traverses une dépression, une anxiété qui t'empêche de vivre ou un trouble des conduites alimentaires, commence par voir ton médecin ou un psychologue. Et si tu viens me voir, on en parle ensemble : je peux t'aider à trouver le bon interlocuteur. Pour savoir comment repérer un praticien fiable (et ceux à fuir), lis [thérapies alternatives : ce qui marche vraiment](/therapies-alternatives-ce-qui-marche-vraiment). Et mes propres engagements sont dans ma [charte éthique](/charte-ethique).
 
 ## D'autres lignes d'écoute
 

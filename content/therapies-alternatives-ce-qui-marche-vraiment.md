@@ -155,6 +155,8 @@ Au fond, le succès des alternatives dit surtout **ce qui manque au soin classiq
 - pratique des **tarifs clairs**, annoncés à l'avance ;
 - sait **t'orienter** vers quelqu'un d'autre quand ça dépasse ses compétences.
 
+Pour ma part, j'ai mis mes engagements noir sur blanc dans ma [charte éthique](/charte-ethique).
+
 ## Le meilleur des deux mondes
 
 En résumé, ma recette (non brevetée, non énergétique, mais testée) :

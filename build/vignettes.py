@@ -64,6 +64,7 @@ VIGNETTES = {
     "tcc-therapie-cognitivo-comportementale": ("aide", "Les TCC"),
     "qui-consulter-quand-on-va-mal": ("aide", "Qui consulter ?"),
     "therapies-alternatives-ce-qui-marche-vraiment": ("aide", "Alternatif ou prouvé ?"),
+    "charte-ethique": ("aide", "Charte éthique"),
 }
 
 

@@ -89,7 +89,7 @@ TITRES = {
 DESCRIPTIONS = {
     "/surmonter-la-depression": "Traiter et guérir la dépression : les étapes essentielles, des réflexions et des actions concrètes à appliquer dans tous les domaines de ta vie.",
 }
-GUIDES = ["/qui-consulter-quand-on-va-mal", "/tcc-therapie-cognitivo-comportementale", "/therapies-alternatives-ce-qui-marche-vraiment"]
+GUIDES = ["/qui-consulter-quand-on-va-mal", "/tcc-therapie-cognitivo-comportementale", "/therapies-alternatives-ce-qui-marche-vraiment", "/charte-ethique"]
 THEME_GUIDES = ("aide", "Comprendre et trouver de l'aide")
 THEME_DE = {"/" + u: (cle, nom) for cle, nom, liste in THEMES for u in liste.split()}
 
@@ -107,6 +107,7 @@ PAGES_SOURCE = {
             ('* Respiration holotropique\n', "* [Respiration holotropique](/respiration-consciente-rebirth-holotropique)\n"),
             ('* Breathwork BBTRS\n', "* [Breathwork BBTRS](/respiration-consciente-rebirth-holotropique)\n"),
             ('* Thérapie des parts (IFS – Internal Family Systems)\n', "* [Thérapie des parts (IFS – Internal Family Systems)](/ifs-therapie-des-parts)\n"),
+            ('👉 [Découvrir comment se déroule un accompagnement](therapie-psycho-corporelle.html)', '👉 [Découvrir comment se déroule un accompagnement](therapie-psycho-corporelle.html)  \n👉 [Lire ma charte éthique](/charte-ethique)'),
             ('* Thérapie psycho-corporelle consciente', "* [Thérapie psycho-corporelle consciente](/therapie-psycho-corporelle)"),
             ('* Alchimie émotionnelle & Écologie intérieure (Yann Thibaud)', "* [Alchimie émotionnelle & Écologie intérieure (Yann Thibaud)](/ecologie-interieure-pourquoi)"),
             ('* Régulation du système nerveux', "* [Régulation du système nerveux](/ressources-bien-etre/gratitude-reguler-systeme-nerveux)"),
@@ -413,6 +414,7 @@ def gabarit(url, titre, description, corps, image=None, actif=None):
         <li><a href="/qui-consulter-quand-on-va-mal">Qui consulter quand on va mal ?</a></li>
         <li><a href="/tcc-therapie-cognitivo-comportementale">Les TCC, guide complet</a></li>
         <li><a href="/therapies-alternatives-ce-qui-marche-vraiment">Alternatif ou prouvé ?</a></li>
+        <li><a href="/charte-ethique">Charte éthique</a></li>
         <li><a href="/temoignages">Témoignages</a></li>
         <li><a href="https://www.facebook.com/nathanael.francisco" rel="noopener">Facebook</a></li>
       </ul>
