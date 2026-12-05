@@ -168,7 +168,7 @@ Les TCC ne sont pas une baguette magique, et elles ne conviennent pas à tout le
 
 ## Et le corps ?
 
-Les TCC agissent beaucoup par la pensée et le comportement, et la troisième vague a fait une place à la pleine conscience et aux sensations corporelles. Dans mon travail, j'accompagne justement par le corps : présence, toucher, respiration, mouvement. Je le vois comme **un complément**, pas comme une alternative : quand le système nerveux s'apaise, les outils de la TCC deviennent souvent plus faciles à utiliser.
+Les TCC agissent beaucoup par la pensée et le comportement, et la troisième vague a fait une place à la pleine conscience et aux sensations corporelles. Dans mon travail, j'accompagne justement par le corps : présence, toucher, respiration, mouvement. Je le vois comme **un complément**, pas comme une alternative (j'en parle franchement dans [thérapies alternatives : ce qui marche vraiment](/therapies-alternatives-ce-qui-marche-vraiment)) : quand le système nerveux s'apaise, les outils de la TCC deviennent souvent plus faciles à utiliser.
 
 ## Comment trouver un thérapeute TCC ?
 
