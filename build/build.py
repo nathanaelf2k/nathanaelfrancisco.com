@@ -59,20 +59,25 @@ ressources-bien-etre/les-5-corps-carte-experience-humaine
 education-somatique
 ressources-bien-etre/ecologie-interieure-trouver-ta-propre-voie
 compulsions-alimentaires-hyperphagie
+theorie-polyvagale
+somatic-experiencing
+ifs-therapie-des-parts
+respiration-consciente-rebirth-holotropique
 """.split()
 
 THEMES = [
     ("emotions", "Émotions et libération émotionnelle", """comment-fonctionnent-les-emotions alchimie-emotionnelle-transmutation-directe
         alchimie-emotionnelle-le-scenario-de-guerison ressources-bien-etre/gratitude-reguler-systeme-nerveux
         ressources-bien-etre/yoga-du-rire-emotions le-travail-the-work-byron-katie ressources-bien-etre/pourquoi-je-mange-trop
-        compulsions-alimentaires-hyperphagie
+        compulsions-alimentaires-hyperphagie ifs-therapie-des-parts
         ressources-bien-etre/dialogue-imago-guide-pratique"""),
     ("deprime", "Déprime et dépression", """surmonter-la-depression difference-tristesse-fatigue-depression perte-de-plaisir-anhedonie-depression
         biais-negativite-depression-perception-realite et-si-ta-deprime-ton-manque-denergie-actuels-etaient-des-cadeaux
         il-existe-tellement-de-plaisirs-dans-la-vie"""),
     ("corps", "Corps, mouvement et massage", """mouvements-spontanes-exercices-tre-trauma-releasing-exercices mouvement-regenerateur-katsugen-undo
         education-somatique rsft-flexibilite-resistance-qualites-profondes ressources-bien-etre/automassage-cuisses
-        ressources-bien-etre/transe-comment-entrer-en-transe article-massage-hawaien-lomi-lomi fight-club"""),
+        ressources-bien-etre/transe-comment-entrer-en-transe article-massage-hawaien-lomi-lomi fight-club
+        theorie-polyvagale somatic-experiencing respiration-consciente-rebirth-holotropique"""),
     ("sens", "Sens, chemin intérieur et thérapie", """ressources-bien-etre/mission-de-vie-quete-de-sens-vide-existentiel creation-de-realite
         therapie-et-non-dualite ressources-bien-etre/les-5-corps-carte-experience-humaine ecologie-interieure-pourquoi
         ressources-bien-etre/ecologie-interieure-trouver-ta-propre-voie ressources-bien-etre/comment-trouver-therapeute-qui-me-convienne
@@ -93,6 +98,13 @@ PAGES_SOURCE = {
         sous_titre="Thérapeute psycho-corporel, je t'accompagne pour libérer les difficultés émotionnelles et les blocages.",
         couper_avant="![](../images/67c72e044f00b_0.ProfilePicNathanael.jpg)",
         remplacer=[
+            ('* Approche inspirée du Somatic Experiencing (Peter Levine)\n', "* [Approche inspirée du Somatic Experiencing (Peter Levine)](/somatic-experiencing)\n"),
+            ('* Théorie polyvagale (Stephen Porges)\n', "* [Théorie polyvagale (Stephen Porges)](/theorie-polyvagale)\n"),
+            ('* Respiration consciente\n', "* [Respiration consciente](/respiration-consciente-rebirth-holotropique)\n"),
+            ('* Rebirth\n', "* [Rebirth](/respiration-consciente-rebirth-holotropique)\n"),
+            ('* Respiration holotropique\n', "* [Respiration holotropique](/respiration-consciente-rebirth-holotropique)\n"),
+            ('* Breathwork BBTRS\n', "* [Breathwork BBTRS](/respiration-consciente-rebirth-holotropique)\n"),
+            ('* Thérapie des parts (IFS – Internal Family Systems)\n', "* [Thérapie des parts (IFS – Internal Family Systems)](/ifs-therapie-des-parts)\n"),
             ('* Thérapie psycho-corporelle consciente', "* [Thérapie psycho-corporelle consciente](/therapie-psycho-corporelle)"),
             ('* Alchimie émotionnelle & Écologie intérieure (Yann Thibaud)', "* [Alchimie émotionnelle & Écologie intérieure (Yann Thibaud)](/ecologie-interieure-pourquoi)"),
             ('* Régulation du système nerveux', "* [Régulation du système nerveux](/ressources-bien-etre/gratitude-reguler-systeme-nerveux)"),
