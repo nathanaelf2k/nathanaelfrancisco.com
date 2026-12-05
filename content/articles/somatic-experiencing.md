@@ -63,7 +63,7 @@ Si une émotion devient trop forte, arrête-toi, ouvre les yeux, regarde autour 
 
 ## Comment je l'utilise en séance
 
-Je ne suis pas praticien certifié Somatic Experiencing : mon approche **s'en inspire**, en particulier la titration, la pendulation et l'attention aux sensations. Je l'associe à d'autres outils de décharge du corps, comme les [TRE (exercices de libération des tensions et du trauma)](/mouvements-spontanes-exercices-tre-trauma-releasing-exercices) ou le [mouvement régénérateur](/mouvement-regenerateur-katsugen-undo). La carte de la [théorie polyvagale](/theorie-polyvagale) m'aide aussi à repérer où en est ton système nerveux.
+Je ne suis pas praticien certifié Somatic Experiencing : mon approche **s'en inspire**, en particulier la titration, la pendulation et l'attention aux sensations. Je l'associe à d'autres outils de décharge du corps, comme les [TRE (exercices de libération des tensions et du trauma)](/mouvements-spontanes-exercices-tre-trauma-releasing-exercices) ou le [mouvement régénérateur](/mouvement-regenerateur-katsugen-undo). Pour comprendre plus largement le trauma, voir mon article sur [le psychotraumatisme et la mémoire traumatique](/psychotraumatisme-memoire-traumatique). La carte de la [théorie polyvagale](/theorie-polyvagale) m'aide aussi à repérer où en est ton système nerveux.
 
 ## Questions fréquentes
 

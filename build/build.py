@@ -63,13 +63,14 @@ theorie-polyvagale
 somatic-experiencing
 ifs-therapie-des-parts
 respiration-consciente-rebirth-holotropique
+psychotraumatisme-memoire-traumatique
 """.split()
 
 THEMES = [
     ("emotions", "Émotions et libération émotionnelle", """comment-fonctionnent-les-emotions alchimie-emotionnelle-transmutation-directe
         alchimie-emotionnelle-le-scenario-de-guerison ressources-bien-etre/gratitude-reguler-systeme-nerveux
         ressources-bien-etre/yoga-du-rire-emotions le-travail-the-work-byron-katie ressources-bien-etre/pourquoi-je-mange-trop
-        compulsions-alimentaires-hyperphagie ifs-therapie-des-parts
+        compulsions-alimentaires-hyperphagie ifs-therapie-des-parts psychotraumatisme-memoire-traumatique
         ressources-bien-etre/dialogue-imago-guide-pratique"""),
     ("deprime", "Déprime et dépression", """surmonter-la-depression difference-tristesse-fatigue-depression perte-de-plaisir-anhedonie-depression
         biais-negativite-depression-perception-realite et-si-ta-deprime-ton-manque-denergie-actuels-etaient-des-cadeaux
@@ -520,7 +521,7 @@ def construire():
         desc = DESCRIPTIONS.get(url) or meta.get("description") or texte_brut(corps_html)
         img = vignette_de(url) or premiere_image(corps_html)
         cle, nom_theme = THEME_DE.get(url, ("", "Articles"))
-        urgence = URGENCE_ARTICLE if cle in ("deprime", "emotions") else ""
+        urgence = URGENCE_ARTICLE if cle in ("deprime", "emotions") and "encadre urgence" not in corps_html else ""
         page = bandeau(h1, None, (nom_theme, f"/posts#{cle}" if cle else "/posts")) + f'<div class="page"><article class="contenu">{urgence}{corps_html}{suite_article()}</article></div>'
         ecrire(url, gabarit(url, meta.get("titre", h1), desc, page, img, actif="/posts"))
         fiches.append(dict(url=url, titre=h1, resume=desc, image=img))

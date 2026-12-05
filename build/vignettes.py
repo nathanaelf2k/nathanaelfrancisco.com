@@ -34,6 +34,7 @@ VIGNETTES = {
     "yoga-du-rire-emotions": ("emotions", "Yoga du rire"),
     "compulsions-alimentaires-hyperphagie": ("emotions", "Hyperphagie"),
     "ifs-therapie-des-parts": ("emotions", "IFS, les parts"),
+    "psychotraumatisme-memoire-traumatique": ("emotions", "Psycho-traumatisme"),
     "surmonter-la-depression": ("deprime", "Surmonter la dépression"),
     "difference-tristesse-fatigue-depression": ("deprime", "Tristesse ou dépression ?"),
     "perte-de-plaisir-anhedonie-depression": ("deprime", "Anhédonie"),
