@@ -172,6 +172,10 @@ li::marker { color: var(--turquoise); }
 .encadre h2 { margin-top: 0; }
 .encadre .telephone { font-family: var(--titre); font-weight: 700; font-size: 1.6rem; margin: 0 0 .3rem; font-variant-numeric: tabular-nums; }
 .encadre .actions { margin-bottom: 0; }
+.encadre.urgence { background: #fff; border: 3px solid var(--turquoise-fonce); }
+.encadre.urgence h2 { color: var(--turquoise-fonce); }
+.encadre.urgence p { margin-bottom: .7rem; }
+.sources { font-size: .92rem; color: var(--encre-douce); border-top: 2px solid var(--soleil); padding-top: 1rem; margin-top: 3rem; }
 
 .temoignage { margin: 1.75rem 0; padding: 1.4rem 1.4rem 1.2rem; background: var(--soleil-pale); border-radius: 16px; }
 .temoignage blockquote { margin: 0; padding: 0; border: 0; font-style: normal; }

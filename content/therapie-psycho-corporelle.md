@@ -64,7 +64,7 @@ C'est une peur fréquente, et elle est légitime. On ne cherche pas à « faire 
 
 ### Est-ce adapté si je suis en dépression ?
 
-Oui, dans beaucoup de cas. Et si tu as besoin d'un cadre médical ou d'un soutien complémentaire, on en parle simplement. La priorité reste toujours ta sécurité.
+Mon accompagnement peut venir en complément, mais il ne remplace pas un suivi médical ou psychologique. Si tu traverses une dépression, commence par en parler à ton médecin ou à un psychologue : voir [qui consulter quand on va mal](/qui-consulter-quand-on-va-mal). On peut ensuite voir ensemble ce que le travail corporel peut t'apporter. La priorité reste toujours ta sécurité.
 
 ### Combien de séances faut-il ?
 

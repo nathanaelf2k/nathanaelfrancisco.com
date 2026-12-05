@@ -27,3 +27,7 @@ En laissant ton adresse email, tu accèdes gratuitement au Centre de Ressources 
 - [La transmutation directe des émotions](/alchimie-emotionnelle-transmutation-directe)
 
 Tous mes autres [articles](/posts) sont aussi en accès libre.
+
+## Tu traverses une période difficile ?
+
+Ces pratiques peuvent soutenir, mais elles ne remplacent pas un suivi. Pour savoir vers qui te tourner : [qui consulter quand on va mal](/qui-consulter-quand-on-va-mal).

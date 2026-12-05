@@ -369,6 +369,7 @@ def gabarit(url, titre, description, corps, image=None, actif=None):
       <ul>
         <li><a href="/posts">Articles</a></li>
         <li><a href="/ressources-bien-etre">Rejoindre la Tribu</a></li>
+        <li><a href="/qui-consulter-quand-on-va-mal">Qui consulter quand on va mal ?</a></li>
         <li><a href="/temoignages">Témoignages</a></li>
         <li><a href="https://www.facebook.com/nathanael.francisco" rel="noopener">Facebook</a></li>
       </ul>
@@ -388,6 +389,13 @@ def bandeau(h1, sous_titre=None, fil=None):
         f = f'<p class="fil"><a href="{lien}">{html.escape(nom)}</a></p>' if lien else f'<p class="fil">{html.escape(nom)}</p>'
     s = f'<p class="sous-titre">{html.escape(sous_titre)}</p>' if sous_titre else ""
     return f'<div class="bandeau"><div class="bandeau-interieur">{f}<h1>{html.escape(h1)}</h1>{s}</div></div>'
+
+
+URGENCE_ARTICLE = """<aside class="encadre urgence">
+<h2>Si tu vas vraiment mal</h2>
+<p>Cet article partage mon expérience et des pistes, il ne remplace pas un avis médical. Si tu traverses une période très difficile, parles-en à ton médecin ou à un psychologue : voir <a href="/qui-consulter-quand-on-va-mal">qui consulter quand on va mal</a>.</p>
+<p>En cas d'idées suicidaires, pour toi ou un proche : <strong>3114</strong>, gratuit, confidentiel, 24 h/24.</p>
+</aside>"""
 
 
 def suite_article():
@@ -464,7 +472,8 @@ def construire():
         desc = DESCRIPTIONS.get(url) or meta.get("description") or texte_brut(corps_html)
         img = premiere_image(corps_html)
         cle, nom_theme = THEME_DE.get(url, ("", "Articles"))
-        page = bandeau(h1, None, (nom_theme, f"/posts#{cle}" if cle else "/posts")) + f'<div class="page"><article class="contenu">{corps_html}{suite_article()}</article></div>'
+        urgence = URGENCE_ARTICLE if cle in ("deprime", "emotions") else ""
+        page = bandeau(h1, None, (nom_theme, f"/posts#{cle}" if cle else "/posts")) + f'<div class="page"><article class="contenu">{urgence}{corps_html}{suite_article()}</article></div>'
         ecrire(url, gabarit(url, meta.get("titre", h1), desc, page, img, actif="/posts"))
         fiches.append(dict(url=url, titre=h1, resume=desc, image=img))
         pages_sitemap.append(url)
