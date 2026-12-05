@@ -80,7 +80,7 @@ THEMES = [
         theorie-polyvagale somatic-experiencing respiration-consciente-rebirth-holotropique"""),
     ("sens", "Sens, chemin intérieur et thérapie", """ressources-bien-etre/mission-de-vie-quete-de-sens-vide-existentiel creation-de-realite
         therapie-et-non-dualite ressources-bien-etre/les-5-corps-carte-experience-humaine ecologie-interieure-pourquoi
-        ressources-bien-etre/ecologie-interieure-trouver-ta-propre-voie ressources-bien-etre/comment-trouver-therapeute-qui-me-convienne
+        ressources-bien-etre/ecologie-interieure-trouver-ta-propre-voie 
         integrer-seance-stage-therapeutique souvenirs-ecrans je-reviens-de-cuba"""),
 ]
 TITRES = {
@@ -89,6 +89,8 @@ TITRES = {
 DESCRIPTIONS = {
     "/surmonter-la-depression": "Traiter et guérir la dépression : les étapes essentielles, des réflexions et des actions concrètes à appliquer dans tous les domaines de ta vie.",
 }
+GUIDES = ["/qui-consulter-quand-on-va-mal", "/tcc-therapie-cognitivo-comportementale", "/therapies-alternatives-ce-qui-marche-vraiment"]
+THEME_GUIDES = ("aide", "Comprendre et trouver de l'aide")
 THEME_DE = {"/" + u: (cle, nom) for cle, nom, liste in THEMES for u in liste.split()}
 
 # Pages reprises du site d'origine, avec leurs retouches.
@@ -172,6 +174,7 @@ MENU = [
     ("Stages", "/stages"),
     ("Articles", "/posts"),
     ("Ressources", "/ressources-bien-etre"),
+    ("Trouver de l'aide", "/qui-consulter-quand-on-va-mal"),
     ("Qui suis-je", "/a-propos"),
 ]
 
@@ -320,6 +323,11 @@ def md_vers_html(texte):
 PAS_VIGNETTE = re.compile(r"(profil|profile|photonath|idpic|logo|facebook|instagram|youtube|linkedin|whatsapp)", re.I)
 
 
+def vignette_de(url):
+    nom = url.rstrip("/").split("/")[-1]
+    return f"/vignettes/{nom}.jpg" if (STATIQUE / "vignettes" / f"{nom}.jpg").exists() else None
+
+
 def premiere_image(html_txt):
     for src in re.findall(r'<img[^>]+src="(/images/[^"]+)"', html_txt):
         if not PAS_VIGNETTE.search(src):
@@ -455,14 +463,17 @@ def construire():
     pages_sitemap = []
 
     # Pages écrites à la main
+    guides = []
     for f in sorted(CONTENU.glob("*.md")):
         meta, corps = lire_md(f)
         url = meta["url"]
         fil = (meta["fil"], None) if meta.get("fil") else None
         h = bandeau(meta["h1"], meta.get("sous_titre"), fil) + f'<div class="page"><article class="contenu">{md_vers_html(corps)}</article></div>'
         actif = url if any(url == l for _, l in MENU) else None
-        ecrire(url, gabarit(url, meta["titre"], meta["description"], h, actif=actif))
+        ecrire(url, gabarit(url, meta["titre"], meta["description"], h, vignette_de(url), actif=actif))
         pages_sitemap.append(url)
+        if url in GUIDES:
+            guides.append(dict(url=url, titre=meta["h1"], resume=meta["description"], image=vignette_de(url)))
 
     # Pages reprises du site d'origine
     for nom, opts in PAGES_SOURCE.items():
@@ -505,7 +516,7 @@ def construire():
         url = "/" + chemin_url
         meta["titre"] = TITRES.get(url, meta.get("titre", h1))
         desc = DESCRIPTIONS.get(url) or meta.get("description") or texte_brut(corps_html)
-        img = premiere_image(corps_html)
+        img = vignette_de(url) or premiere_image(corps_html)
         cle, nom_theme = THEME_DE.get(url, ("", "Articles"))
         urgence = URGENCE_ARTICLE if cle in ("deprime", "emotions") else ""
         page = bandeau(h1, None, (nom_theme, f"/posts#{cle}" if cle else "/posts")) + f'<div class="page"><article class="contenu">{urgence}{corps_html}{suite_article()}</article></div>'
@@ -522,12 +533,13 @@ def construire():
                        f'<p class="resume">{html.escape(texte_brut(a["resume"], 130))}</p></a></li>')
         return '<ul class="articles">' + "".join(out) + "</ul>"
 
-    sommaire = "".join(f'<a class="bouton bouton-clair" href="#{cle}">{nom}</a>' for cle, nom, _ in THEMES)
-    sections = ""
+    sommaire = f'<a class="bouton bouton-clair" href="#{THEME_GUIDES[0]}">{THEME_GUIDES[1]}</a>' + "".join(f'<a class="bouton bouton-clair" href="#{cle}">{nom}</a>' for cle, nom, _ in THEMES)
+    aide = guides + [f for f in fiches if f["url"] == "/ressources-bien-etre/comment-trouver-therapeute-qui-me-convienne"]
+    sections = f'<h2 id="{THEME_GUIDES[0]}" class="titre-theme">{THEME_GUIDES[1]}</h2>{liste_articles(aide)}'
     for cle, nom, _ in THEMES:
         items = [f for f in fiches if THEME_DE.get(f["url"], ("",))[0] == cle]
         sections += f'<h2 id="{cle}" class="titre-theme">{nom}</h2>{liste_articles(items)}'
-    sans = [f for f in fiches if f["url"] not in THEME_DE]
+    sans = [f for f in fiches if f["url"] not in THEME_DE and f not in aide]
     if sans:
         sections += f'<h2 class="titre-theme">Autres articles</h2>{liste_articles(sans)}'
     page = (bandeau("Articles", "Émotions, corps, déprime, pratiques : ce que j'apprends en chemin, en accès libre.")

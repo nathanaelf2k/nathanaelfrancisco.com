@@ -46,13 +46,14 @@ a:hover { text-decoration-thickness: 2px; }
 .marque { font-family: var(--titre); font-weight: 700; font-size: 1.15rem; line-height: 1.1; color: var(--turquoise-fonce); text-decoration: none; letter-spacing: -.01em; }
 .marque small { display: block; font-weight: 400; font-style: italic; font-size: .78rem; color: var(--encre); letter-spacing: 0; margin-top: .15rem; }
 .menu { font-family: var(--titre); font-weight: 500; font-size: .95rem; }
-.menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.15rem; align-items: center; }
+.menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1rem; align-items: center; }
+.menu a { white-space: nowrap; }
 .menu a { color: var(--encre); text-decoration: none; }
 .menu a:hover, .menu a[aria-current="page"] { color: var(--turquoise-fonce); text-decoration: underline; text-decoration-thickness: 2px; }
 .menu .menu-contact a { background: var(--turquoise-fonce); color: #fff; padding: .5rem 1rem; border-radius: 999px; text-decoration: none; }
 .menu .menu-contact a:hover { background: var(--encre); color: #fff; }
 .menu-mobile { display: none; }
-@media (max-width: 960px) {
+@media (max-width: 1180px) {
   .menu { display: none; }
   .menu-mobile { display: block; position: relative; font-family: var(--titre); }
   .menu-mobile summary { list-style: none; cursor: pointer; font-weight: 700; color: var(--turquoise-fonce); padding: .45rem .9rem; border: 2px solid var(--turquoise-fonce); border-radius: 999px; font-size: .95rem; }

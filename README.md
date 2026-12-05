@@ -10,3 +10,7 @@ Site de Nathanaël Francisco, thérapeute psycho-corporel à Die (Drôme) et en 
 
 Pour reconstruire : `pip install markdown pillow` puis `python3 build/build.py`.
 Quand le site passera sur le vrai domaine : `PROVISOIRE=0 python3 build/build.py` (autorise l'indexation par Google).
+
+## Vignettes des articles
+
+Une illustration par article dans `static/vignettes/`, générée par `python3 build/vignettes.py` (formes et couleurs selon le thème, mot-clé lisible). Pour un nouvel article : ajouter une ligne dans `VIGNETTES`, relancer le script puis le build.
