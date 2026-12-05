@@ -37,7 +37,7 @@ Ce n'est donc pas un manque de volonté : ce sont des **mécanismes**, et ils se
 
 ## Le programme en pratique
 
-Selon les recherches résumées dans le livre, la **TCC** est le traitement le mieux étudié : elle agit vite sur les crises, et durablement pour une majorité de personnes. Une version allégée, l'**auto-assistance guidée** (suivre un programme comme celui-ci avec un soutien régulier), donne aussi de bons résultats. Voici les étapes, avec des outils concrets.
+Selon les recherches résumées dans le livre, la **TCC** est le traitement le mieux étudié : elle agit vite sur les crises, et durablement pour une majorité de personnes. Une version allégée, l'**auto-assistance guidée** (suivre un programme comme celui-ci avec un soutien régulier), donne aussi de bons résultats. Pour comprendre cette approche en général, voir mon [guide des TCC](/tcc-therapie-cognitivo-comportementale). Voici les étapes, avec des outils concrets.
 
 ### Étape 1 : tenir un journal d'observation
 

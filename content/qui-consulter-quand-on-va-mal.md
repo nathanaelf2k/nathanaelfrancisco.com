@@ -27,7 +27,7 @@ Tu n'as pas besoin d'arriver avec un discours préparé. « Je ne vais pas bien 
 
 ### Le psychologue
 
-Il t'écoute, t'aide à comprendre ce que tu vis et t'accompagne avec différentes approches, par exemple les TCC (thérapies cognitivo-comportementales). Il n'est pas médecin et ne prescrit pas de médicaments. Tu peux le consulter directement, sans ordonnance.
+Il t'écoute, t'aide à comprendre ce que tu vis et t'accompagne avec différentes approches, par exemple les TCC (thérapies cognitivo-comportementales, voir [mon guide complet sur les TCC](/tcc-therapie-cognitivo-comportementale)). Il n'est pas médecin et ne prescrit pas de médicaments. Tu peux le consulter directement, sans ordonnance.
 
 **Mon soutien psy** : jusqu'à 12 séances par an chez un psychologue partenaire, remboursées par l'Assurance maladie, en accès direct. La séance coûte 50 €, remboursée à 60 % par l'Assurance maladie, et ta mutuelle complète en général le reste. C'est pour tout le monde, dès 3 ans, sans condition de revenus.
 
