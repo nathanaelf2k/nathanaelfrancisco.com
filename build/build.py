@@ -58,14 +58,14 @@ ressources-bien-etre/yoga-du-rire-emotions
 ressources-bien-etre/les-5-corps-carte-experience-humaine
 education-somatique
 ressources-bien-etre/ecologie-interieure-trouver-ta-propre-voie
-crises-alimentaires-comprendre-et-agir
+compulsions-alimentaires-hyperphagie
 """.split()
 
 THEMES = [
     ("emotions", "Émotions et libération émotionnelle", """comment-fonctionnent-les-emotions alchimie-emotionnelle-transmutation-directe
         alchimie-emotionnelle-le-scenario-de-guerison ressources-bien-etre/gratitude-reguler-systeme-nerveux
         ressources-bien-etre/yoga-du-rire-emotions le-travail-the-work-byron-katie ressources-bien-etre/pourquoi-je-mange-trop
-        crises-alimentaires-comprendre-et-agir
+        compulsions-alimentaires-hyperphagie
         ressources-bien-etre/dialogue-imago-guide-pratique"""),
     ("deprime", "Déprime et dépression", """surmonter-la-depression difference-tristesse-fatigue-depression perte-de-plaisir-anhedonie-depression
         biais-negativite-depression-perception-realite et-si-ta-deprime-ton-manque-denergie-actuels-etaient-des-cadeaux
@@ -110,6 +110,7 @@ PAGES_SOURCE = {
 
 # Anciennes adresses qui ne sont plus des pages : redirection définitive (301).
 REDIRECTIONS = {
+    "/crises-alimentaires-comprendre-et-agir": "/compulsions-alimentaires-hyperphagie",
     "/accompagnement-psycho-corporel": "/therapie-psycho-corporelle",
     "/seance-individuelle": "/therapie-psycho-corporelle",
     "/difficultes-emotionnelles-blocages": "/therapie-psycho-corporelle",

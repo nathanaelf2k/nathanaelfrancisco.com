@@ -140,6 +140,17 @@ li::marker { color: var(--turquoise); }
 .derniers-interieur { max-width: var(--large); margin: 0 auto; }
 .derniers h2 { margin-top: 0; }
 
+/* Tableaux et schémas des articles */
+.tableau-defilant { overflow-x: auto; margin: 1.5rem 0; }
+.tableau-defilant table { margin: 0; min-width: 34rem; font-size: .95rem; }
+.tableau-defilant th { background: var(--soleil-pale); font-family: var(--titre); font-weight: 600; font-size: .85rem; color: var(--turquoise-fonce); }
+.camemberts { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+.camemberts figure { margin: 0; text-align: center; }
+.camembert { width: 11rem; height: 11rem; border-radius: 50%; margin: 0 auto 1rem; }
+.camembert-a { background: conic-gradient(var(--turquoise-fonce) 0 58%, #9fd3cd 58% 72%, var(--soleil) 72% 84%, #ffe9a0 84% 93%, #d6efeb 93% 100%); }
+.camembert-b { background: conic-gradient(var(--turquoise-fonce) 0 14%, #9fd3cd 14% 36%, var(--soleil) 36% 58%, #ffe9a0 58% 78%, #d6efeb 78% 100%); }
+.camemberts figcaption { font-size: .95rem; line-height: 1.5; color: var(--encre-douce); }
+
 /* Bandeau Tribu */
 .tribu { background: var(--turquoise-fonce); color: #fff; padding: clamp(3rem, 8vw, 5rem) 1.25rem; }
 .tribu-interieur { max-width: var(--mesure); margin: 0 auto; }
