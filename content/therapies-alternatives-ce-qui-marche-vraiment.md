@@ -13,6 +13,7 @@ fil: Comprendre et trouver de l'aide
 <h2>En bref</h2>
 <ul>
 <li><strong>Beaucoup de pratiques alternatives font du bien</strong> : détente, présence, lien, sentiment d'être écouté. C'est réel, et ce n'est pas rien.</li>
+<li><strong>Il y a une part de mystère</strong> dans certaines expériences, et je ne la nie pas. Mais je ne la vends pas.</li>
 <li><strong>Faire du bien n'est pas soigner une maladie.</strong> Pour une dépression, un trouble anxieux, un cancer, un diabète, les traitements évalués restent la base.</li>
 <li>Le vrai danger, c'est le <strong>retard ou l'abandon de soins</strong>, et la <strong>culpabilisation</strong> (« si tu es malade, c'est que tu as mal pensé »).</li>
 <li>La bonne question n'est pas « médecine ou alternatif ? » mais <strong>« quoi, pour quoi, avec qui, et à côté de quoi ? »</strong></li>
@@ -36,7 +37,11 @@ C'est joli, c'est porteur d'espoir, ça donne une impression de pouvoir sur sa v
 
 ### Les soins énergétiques
 
-Reiki, magnétisme, soins à distance : les études rigoureuses ne montrent pas d'effet au-delà de ce qu'on appelle l'**effet placebo** et l'effet du contexte (la relation, l'attention, le moment de calme). Ce n'est pas rien : ces effets existent et peuvent apaiser. Mais ce n'est pas l'« énergie » qui agit.
+Là, je vais être nuancé, parce que je suis concerné. Quand je pose les mains, ça chauffe, ça picote, il se passe quelque chose. Les personnes que j'accompagne le sentent aussi. **Ces sensations sont réelles**, je ne vais pas te dire le contraire.
+
+La question, c'est de savoir **ce qu'elles sont**. Est-ce une énergie qui passe d'une personne à l'autre ? Ou la chaleur des mains, l'attention, la détente profonde, le système nerveux qui s'apaise au contact d'un autre ? Honnêtement : on ne sait pas tout. Ce qu'on sait, c'est que les études rigoureuses n'ont pas réussi à mettre en évidence une énergie mesurable, ni un effet du reiki ou du magnétisme sur une maladie, au-delà de l'effet placebo et de l'effet de la relation. Dans une expérience célèbre publiée en 1998 dans la revue médicale américaine *JAMA*, des praticiens du « toucher thérapeutique » devaient deviner, sans voir, au-dessus de quelle main se trouvait celle de l'expérimentatrice. Ils n'ont pas fait mieux que le hasard.
+
+Alors j'utilise le mot « énergie » **comme une façon de nommer ce que je ressens**, pas comme une explication scientifique, et encore moins comme une promesse. Je crois qu'il se passe quelque chose. Je ne prétends pas savoir quoi. Et je ne dirai jamais à quelqu'un que ses mains vont guérir sa maladie.
 
 ### La loi de l'attraction
 
@@ -53,6 +58,22 @@ Le corps et l'esprit sont profondément liés : le stress affecte l'immunité, l
 Petite surprise : l'effet placebo est puissant, et il fonctionne même… quand on sait que c'est un placebo. Des essais menés avec des **placebos « ouverts »** (les patients savent que la pilule ne contient rien) montrent quand même une amélioration des symptômes, et plusieurs méta-analyses le confirment, surtout pour ce qu'on ressent (douleur, fatigue, stress).
 
 Ce que ça dit : **l'attention, le rituel, la relation, la confiance ont un vrai pouvoir de soulagement.** C'est une partie de ce qui se passe dans un soin alternatif, et aussi chez un bon médecin. Ce que ça ne dit pas : qu'un placebo fait régresser une tumeur ou guérit une dépression sévère.
+
+## Et le mystère, dans tout ça ?
+
+Être rigoureux, ce n'est pas être **scientiste**, c'est-à-dire croire que seul ce qui se mesure existe. La science est une méthode formidable pour vérifier ce qui soigne. Elle ne prétend pas avoir tout expliqué de l'expérience humaine.
+
+Et en séance, il se passe parfois des choses qui dépassent ce que je sais expliquer. Un jour, pendant un massage, alors que j'avais les mains posées sur les pieds d'une femme, elle s'est redressée d'un coup, a tiré la langue et s'est mise à parler dans une langue que je ne connaissais pas. J'ai eu des frissons partout. Je suis resté là, présent, relié, à veiller sur ce qui se montrait, sans chercher à le diriger ni à l'arrêter. Puis c'est passé, et elle est revenue, apaisée.
+
+Qu'est-ce que c'était ? Une expérience spirituelle, une transe, une libération ? Une réaction de dissociation, comme le corps en produit parfois après un traumatisme ? Je ne sais pas. Probablement que plusieurs lectures sont vraies en même temps. Les états de transe, les expériences de mort imminente, ces moments où « quelque chose passe » sont décrits dans toutes les cultures. Les chercheurs les étudient, sans pouvoir dire aujourd'hui ce qu'ils sont vraiment. Les guérisons inattendues existent aussi, sans qu'on sache pourquoi elles arrivent chez l'un et pas chez l'autre.
+
+Ma position tient en une phrase : **je crois au mystère, je ne le vends pas.** Le spirituel peut avoir toute sa place dans l'expérience, jamais dans la promesse de guérison. Et quand ces moments arrivent, ce qui compte, c'est le cadre :
+
+- **la présence et le calme** : ne pas avoir peur, ne pas s'exalter non plus ;
+- **la sécurité** : la personne reste libre, on peut s'arrêter à tout moment ;
+- **le retour au corps** : sentir ses pieds, sa respiration, regarder la pièce, boire de l'eau ;
+- **le temps de l'intégration** : parler de ce qui s'est passé, sans plaquer d'interprétation ;
+- **l'orientation si besoin** : si ces états reviennent souvent, font peur ou désorganisent la vie, on en parle à un médecin ou à un psychologue.
 
 ## Le vrai danger : le retard de soin
 
@@ -138,7 +159,7 @@ La plupart sont sans danger en elles-mêmes. Le risque principal vient du retard
 
 ### Le reiki et les soins énergétiques ont-ils un effet ?
 
-Ils peuvent apporter de la détente et un sentiment de bien-être, liés à la relation, au calme et à l'effet placebo. Les études rigoureuses ne montrent pas d'effet propre de « l'énergie », ni d'effet sur une maladie.
+Ils peuvent apporter de la détente et un sentiment de bien-être, et les sensations ressenties (chaleur, picotements) sont réelles. En revanche, les études rigoureuses n'ont pas mis en évidence d'énergie mesurable ni d'effet sur une maladie au-delà du placebo et de la relation.
 
 ### La loi de l'attraction fonctionne-t-elle ?
 
@@ -152,12 +173,12 @@ Oui, à condition de garder les traitements prescrits, d'en parler à son médec
 
 Ne l'arrête pas et parles-en à ton médecin. Inciter à abandonner un traitement est un délit en France depuis 2024. Tu peux signaler une situation à la Miviludes.
 
-<p class="sources"><strong>Sources :</strong> <a href="https://www.cancer.gov/news-events/cancer-currents-blog/2017/alternative-medicine-cancer-survival">National Cancer Institute, étude de Johnson et al. sur la médecine alternative et la survie au cancer</a> ; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6233773">Johnson S. B. et al., JAMA Oncology, 2018</a> ; <a href="https://www.vidal.fr/actualites/31309-sante-et-bien-etre-en-tete-des-signalements-de-derives-sectaires.html">Vidal, rapport d'activité 2022-2024 de la Miviludes</a> ; <a href="https://www.vie-publique.fr/loi/291820-loi-du-10-mai-2024-renforcer-la-lutte-contre-les-derives-sectaires">Vie-publique, loi du 10 mai 2024</a> ; <a href="https://www.nature.com/articles/s41598-021-83148-6">von Wernsdorff M. et al., méta-analyse sur les placebos ouverts, Scientific Reports, 2021</a> ; <a href="https://www.has-sante.fr/jcms/pprd_2974237/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale">HAS, dépression de l'adulte</a>.<br>Ces informations ne remplacent pas un avis médical.</p>
+<p class="sources"><strong>Sources :</strong> <a href="https://www.cancer.gov/news-events/cancer-currents-blog/2017/alternative-medicine-cancer-survival">National Cancer Institute, étude de Johnson et al. sur la médecine alternative et la survie au cancer</a> ; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6233773">Johnson S. B. et al., JAMA Oncology, 2018</a> ; <a href="https://www.vidal.fr/actualites/31309-sante-et-bien-etre-en-tete-des-signalements-de-derives-sectaires.html">Vidal, rapport d'activité 2022-2024 de la Miviludes</a> ; <a href="https://www.vie-publique.fr/loi/291820-loi-du-10-mai-2024-renforcer-la-lutte-contre-les-derives-sectaires">Vie-publique, loi du 10 mai 2024</a> ; <a href="https://www.nature.com/articles/s41598-021-83148-6">von Wernsdorff M. et al., méta-analyse sur les placebos ouverts, Scientific Reports, 2021</a> ; Rosa L. et al., « A Close Look at Therapeutic Touch », JAMA, 1998 ; <a href="https://www.has-sante.fr/jcms/pprd_2974237/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale">HAS, dépression de l'adulte</a>.<br>Ces informations ne remplacent pas un avis médical.</p>
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Les médecines douces sont-elles dangereuses ?","acceptedAnswer":{"@type":"Answer","text":"La plupart sont sans danger en elles-mêmes. Le risque principal vient du retard ou de l'abandon d'un traitement efficace, de pratiques extrêmes et des situations d'emprise."}},
-{"@type":"Question","name":"Le reiki et les soins énergétiques ont-ils un effet ?","acceptedAnswer":{"@type":"Answer","text":"Ils peuvent apporter détente et bien-être, liés à la relation, au calme et à l'effet placebo. Les études rigoureuses ne montrent pas d'effet propre de l'énergie ni d'effet sur une maladie."}},
+{"@type":"Question","name":"Le reiki et les soins énergétiques ont-ils un effet ?","acceptedAnswer":{"@type":"Answer","text":"Ils peuvent apporter détente et bien-être, et les sensations ressenties sont réelles. Les études rigoureuses n'ont pas mis en évidence d'énergie mesurable ni d'effet sur une maladie au-delà du placebo et de la relation."}},
 {"@type":"Question","name":"La loi de l'attraction fonctionne-t-elle ?","acceptedAnswer":{"@type":"Answer","text":"Aucune preuve qu'on attire des événements par la pensée. Imaginer le but, les obstacles et un plan concret fonctionne mieux que visualiser seulement le résultat."}},
 {"@type":"Question","name":"Peut-on combiner médecine et thérapies alternatives ?","acceptedAnswer":{"@type":"Answer","text":"Oui, en gardant les traitements prescrits, en en parlant à son médecin et en choisissant un praticien qui encourage ce suivi."}},
 {"@type":"Question","name":"Que faire si un praticien me conseille d'arrêter mon traitement ?","acceptedAnswer":{"@type":"Answer","text":"Ne l'arrête pas et parles-en à ton médecin. Inciter à abandonner un traitement est un délit en France depuis 2024 ; la situation peut être signalée à la Miviludes."}}
