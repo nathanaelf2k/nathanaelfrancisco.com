@@ -370,7 +370,7 @@ def gabarit(url, titre, description, corps, image=None, actif=None):
 <meta property="og:url" content="{canon}">
 <meta property="og:locale" content="fr_FR">
 {og_image}
-<meta name="theme-color" content="#ffcc00">
+<meta name="theme-color" content="#0b3a37">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/poppins-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>

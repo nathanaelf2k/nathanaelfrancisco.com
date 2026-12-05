@@ -15,11 +15,11 @@ L, H = 1200, 750
 
 # fond, formes (2 couleurs), texte
 PALETTES = {
-    "emotions": ("#00716b", ["#ffcc00", "#3fb8ad"], "#ffffff"),
-    "deprime":  ("#dff1ee", ["#00716b", "#ffcc00"], "#0d3b38"),
-    "corps":    ("#ffcc00", ["#00716b", "#ff9f43"], "#0d3b38"),
+    "emotions": ("#00716b", ["#ffd84a", "#3fb8ad"], "#ffffff"),
+    "deprime":  ("#dff1ee", ["#00716b", "#ffd84a"], "#0d3b38"),
+    "corps":    ("#ffd84a", ["#00716b", "#ff9f43"], "#0d3b38"),
     "sens":     ("#2f9e94", ["#ffe680", "#0d3b38"], "#ffffff"),
-    "aide":     ("#0d3b38", ["#ffcc00", "#3fb8ad"], "#ffffff"),
+    "aide":     ("#1a5c56", ["#ffd84a", "#3fb8ad"], "#ffffff"),
 }
 
 # nom de fichier : (thème, mot-clé)
