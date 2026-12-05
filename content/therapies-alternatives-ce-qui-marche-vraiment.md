@@ -118,6 +118,21 @@ Soyons justes dans les deux sens.
 
 À savoir : en France, le titre de **psychothérapeute** est protégé par la loi. Ce n'est pas le cas de « psychopraticien », « thérapeute » ou « coach » : n'importe qui peut les utiliser. Raison de plus pour exercer son discernement.
 
+## Mais alors, pourquoi un tel succès ?
+
+Si les preuves sont minces, pourquoi tant de gens (moi compris) se tournent vers les alternatives ? Parce qu'elles répondent à de **vrais besoins**, que la médecine et la société comblent mal.
+
+- **Le temps et l'écoute.** Un rendez-vous chez le généraliste dure souvent un quart d'heure. Une séance alternative dure une heure, avec quelqu'un qui t'écoute, te touche, s'intéresse à toute ta vie. C'est d'abord ça qu'on vient chercher.
+- **Les maux mal soulagés.** Fatigue chronique, douleurs diffuses, stress, mal-être sans diagnostic clair. Quand on t'a dit « vos examens sont normaux », tu vas chercher ailleurs.
+- **Le corps oublié.** La médecine soigne des organes, la psychothérapie passe surtout par les mots. Le toucher, la respiration, le mouvement ont peu de place dans le soin classique.
+- **Le besoin de sens.** Les religions reculent, mais les grandes questions restent : pourquoi je souffre, à quoi sert ma vie ? La spiritualité alternative offre des réponses, des rituels, une communauté.
+- **Le besoin de contrôle.** « Tes pensées créent ta réalité » : c'est rassurant, ça redonne du pouvoir face à l'impuissance. Le revers, on l'a vu, c'est la culpabilité.
+- **La méfiance envers les institutions.** Des scandales sanitaires comme celui du Mediator, l'image des laboratoires pharmaceutiques, le sentiment d'être un numéro poussent vers ce qui semble plus « naturel » et plus humain.
+- **Ça fait du bien.** Détente, relation, placebo : ces effets sont réels, et on revient vers ce qui soulage.
+- **Le marché et les réseaux sociaux.** Une promesse simple et belle se partage mieux qu'un discours nuancé. Celui-ci, par exemple, a peu de chances de devenir viral.
+
+Au fond, le succès des alternatives dit surtout **ce qui manque au soin classique** : du temps, du corps, du sens, de la relation. Le piège, c'est de croire qu'elles peuvent aussi remplacer ce que la médecine fait bien.
+
 ## La grille de discernement
 
 ### Fuis si on te dit…
